@@ -90,4 +90,3 @@ The two-wheeler marketplace web app aims to streamline the process of buying, se
 
 **Live Demo:** [vahan-bazar-zeta.vercel.app](https://vahan-bazar-zeta.vercel.app)
 
-**Demo Video:** [Watch on Google Drive](https://drive.google.com/file/d/1f4fIZ22YyiOcwoe0vTsCkfO_s45r4nVh/view?usp=sharing)
